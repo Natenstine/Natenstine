@@ -18,7 +18,7 @@ This GitHub mostly exists for utilities, web projects, Firefox themes, experimen
 - [Culinary Grimoire](https://theculinarygrimoire.com)
 - [Continuum Library](https://continuumlibrary.com)
 - [Byte Booty](https://bytebooty.com)
-- Coming Soon!
+- [Tempered Order](https://temperedorder.com)
 - [Writing & Lore](https://Natenstine.com/Writing)
 - [Codeworks](https://Natenstine.com/Codeworks)
 
