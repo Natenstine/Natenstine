@@ -1,49 +1,56 @@
-# Initializing Nexus...
+# Natenstine
 
-Too many interests. Still building across code, broadcasts, stories, strange worlds, and connected projects.
+**Independent developer · Technical creative · Worldbuilder**
 
-## About
+Building tools. Creating worlds. Connecting ideas.
 
-Natenstine is a connected creative ecosystem built around broadcasts, horror, games, codeworks, stories, music, strange media, and experimental projects.
+I'm an ICT professional and multidisciplinary creator based in Perth, Western Australia. I build software, develop games, design digital experiences, write stories and explore the intersection of technology, creativity and faith.
 
-Some things become full Nodes. Others stay half-finished experiments living somewhere between curiosity and sleep deprivation.
+Natenstine is my personal creative identity. The Nexus connects the projects, brands and worlds that grow from it. Some are practical. Some are strange. Some are both.
 
-This GitHub mostly exists for utilities, web projects, Firefox themes, experiments, automation, and whatever else survives long enough to be uploaded.
+## What I build
 
-## Current Nodes
+- **Software & applications:** cross-platform, local-first tools, personal libraries and productivity software.
+- **Independent games:** narrative horror, interactive fiction, experimental gameplay and interconnected fictional worlds.
+- **Faith & Christian projects:** applications, resources and written work informed by my Christian faith.
+- **IT & automation:** practical systems tooling, endpoint management, service desk resources and workflow automation.
+- **Themes & design:** browser customisation, including Firefox and Safari projects, Obsidian themes and digital interfaces.
+- **Writing & worldbuilding:** horror, speculative fiction, lore and long-form creative projects.
+- **Media & broadcasting:** gaming, live streams, video production, music and creative content.
 
-- [SpookyFiles](https://spookyfiles.online)
-- [Dead Letter Theory](https://deadlettertheory.com/)
-- [Such Geek](https://suchgeek.com/)
-- [Culinary Grimoire](https://theculinarygrimoire.com)
-- [Continuum Library](https://continuumlibrary.com)
-- [Byte Booty](https://bytebooty.com)
-- [Tempered Order](https://temperedorder.com)
-- [Writing & Lore](https://Natenstine.com/Writing)
-- [Codeworks](https://Natenstine.com/Codeworks)
+## How I build
 
-## Signals & Activity
+I favour user-owned data, offline functionality where practical, accessible interfaces and software that avoids unnecessary subscriptions or dependence on developer-hosted services.
 
-[![Firefox Themes](https://img.shields.io/badge/Firefox-Themes-green?style=for-the-badge&logo=firefoxbrowser)](YOUR_FIREFOX_LINK)
-[![The Nexus](https://img.shields.io/badge/The_Nexus-Connected_Projects-darkgreen?style=for-the-badge)](https://natenstine.com/the_nexus)
-![Too Many Interests](https://img.shields.io/badge/Too_Many_Interests-Not_Enough_Time-blue?style=for-the-badge)
+My development workflow combines structured specifications, AI-assisted implementation, testing and iterative refinement. I use open-source components where appropriate, while respecting their licences and the needs of individual projects.
 
-<br>
+## Selected public projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Natenstine&show_icons=true&theme=transparent&hide_border=true)
+| Project | Description |
+| --- | --- |
+| [Windows Endpoint Remediation Toolkit](https://github.com/Natenstine/Windows-Endpoint-Remediation-Toolkit) | Practical Windows remediation and validation resources for Microsoft Intune-managed environments. |
+| [Tech Support Ticket Template](https://github.com/Natenstine/Tech-Support-Ticket-Template) | Adaptable templates for IT support requests, triage and service delivery. |
+| [Natenstine Obsidian Theme](https://github.com/Natenstine/Obsidian-Natenstine-Theme) | A theme for long-form writing, research and worldbuilding. |
+| [Natenstine.com](https://github.com/Natenstine/Natenstine-Site) | The lightweight web home of Natenstine and the Nexus. |
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Natenstine&layout=compact&theme=transparent&hide_border=true)
+Other software, games and creative projects are in active development. Public repositories and release information will be added as those projects become available.
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Natenstine&theme=transparent&hide_border=true)
+## The Nexus
 
-## Currently Building
+An interconnected directory of independent projects, creative brands and ongoing works.
 
-- Firefox themes & browser customisation
-- Nexus web infrastructure
-- Broadcast tooling & automation
-- Experimental utilities
-- Strange unfinished side projects
+- [Such Geek](https://suchgeek.com/) · Products, games and software
+- [Spooky Files](https://spookyfiles.online) · Folklore, anomalies and the unexplained
+- [Dead Letter Theory](https://deadlettertheory.com/) · Music and creative audio
+- [Continuum Library](https://continuumlibrary.com) · Fictional worlds, timelines and reading orders
+- [Tempered Order](https://temperedorder.com) · Discipline, responsibility and refinement
+- [Culinary Grimoire](https://theculinarygrimoire.com) · Food and kitchen craft
+- [Byte Booty](https://bytebooty.com) · Digital discoveries and resources
 
-## Elsewhere
+## Find me elsewhere
 
-Website: [https://natenstine.com](https://natenstine.com)
+[Portfolio](https://natenstine.com) · [The Nexus](https://natenstine.com/the-nexus.html) · [Twitch](https://www.twitch.tv/natenstinegames) · [YouTube](https://www.youtube.com/channel/UCYkj3n76gEt-HwKu1sWp8ZA)
+
+---
+
+*Too many interests. Still building.*
