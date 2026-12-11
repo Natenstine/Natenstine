@@ -18,6 +18,26 @@ Natenstine is my personal creative identity. The Nexus connects the projects, br
 - **Writing & worldbuilding:** horror, speculative fiction, lore and long-form creative projects.
 - **Media & broadcasting:** gaming, live streams, video production, music and creative content.
 
+## Tools & technologies
+
+![Firefox Themes](https://img.shields.io/badge/Firefox-Themes-556B46?style=for-the-badge&logo=firefoxbrowser&logoColor=white)
+![Safari Projects](https://img.shields.io/badge/Safari-Projects-556B46?style=for-the-badge&logo=safari&logoColor=white)
+![Obsidian Themes](https://img.shields.io/badge/Obsidian-Themes-556B46?style=for-the-badge&logo=obsidian&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-394B78?style=for-the-badge)
+![Microsoft Intune](https://img.shields.io/badge/Microsoft-Intune-394B78?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+[![The Nexus](https://img.shields.io/badge/The_Nexus-Connected_Projects-556B46?style=for-the-badge)](https://natenstine.com/the-nexus.html)
+![Too Many Interests](https://img.shields.io/badge/Too_Many_Interests-Not_Enough_Time-671417?style=for-the-badge)
+
 ## How I build
 
 I favour user-owned data, offline functionality where practical, accessible interfaces and software that avoids unnecessary subscriptions or dependence on developer-hosted services.
